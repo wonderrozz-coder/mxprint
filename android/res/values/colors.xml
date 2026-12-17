@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#1D2021</color>
+    <color name="panel">#282828</color>
+    <color name="panel2">#32302F</color>
+    <color name="border">#504945</color>
+    <color name="border_strong">#7C6F64</color>
+    <color name="selection">#504945</color>
+    <color name="text">#EBDBB2</color>
+    <color name="muted">#A89984</color>
+    <color name="disabled">#7C6F64</color>
+    <color name="accent">#7DAEA3</color>
+    <color name="accent_pressed">#6A988E</color>
+    <color name="accent_disabled">#3E4A46</color>
+    <color name="on_accent">#1D2021</color>
+    <color name="on_accent_disabled">#8A928D</color>
+    <color name="danger">#EA6962</color>
+    <color name="success">#A9B665</color>
+    <color name="warning">#D8A657</color>
+    <color name="preview_bg">#181A1A</color>
+    <color name="border_accent">#7DAEA3</color>
+    <color name="pill_ok_bg">#2F3A2E</color>
+    <color name="pill_ok_border">#4D6B45</color>
+    <color name="pill_wait_bg">#3A3428</color>
+    <color name="pill_wait_border">#6B5B39</color>
+    <color name="pill_err_border">#6B3E3A</color>
+</resources>
